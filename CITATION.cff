@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Spatiotemporal Pricing for EV Charging to Mitigate Zonal Power Demand Peaks"
+type: software
+authors:
+  - family-names: "Shishvan"
+    given-names: "Nima Rashgi"
+  - family-names: "Guo"
+    given-names: "Zhaomiao"
+preferred-citation:
+  type: conference-paper
+  title: "Spatiotemporal Pricing for EV Charging to Mitigate Zonal Power Demand Peaks"
+  authors:
+    - family-names: "Shishvan"
+      given-names: "Nima Rashgi"
+    - family-names: "Guo"
+      given-names: "Zhaomiao"
+  collection-title: "2025 IEEE Power & Energy Society General Meeting (PESGM)"
+  year: 2025
+  start: 1
+  end: 5
+  doi: "10.1109/PESGM52009.2025.11225726"
